@@ -1,3 +1,5 @@
+[__HOME__](https://github.com/IT2901-SINTEF01/backend/wiki)
+
 Continuous Integration
 * [Documentation](https://github.com/IT2901-SINTEF01/backend/wiki/Document-CI)
 
