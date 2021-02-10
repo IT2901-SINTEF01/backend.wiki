@@ -1,8 +1,11 @@
 ## Example 1
+__Topic 1__
 * Page 1
-    * Subpage 1
-    * Subpage 2
 * Page 2
+__Topic 2__
+* Page 1
 
 ## Example 2
-- Page 1
+__Topic 1__
+* Page 1
+    * Subpage 1
