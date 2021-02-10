@@ -15,6 +15,8 @@ All tests are located in `/BackendTests/`.
 
 ### Testing framework
 
+This project uses [NUnit](https://nunit.org/), a unit-testing framework for all .Net languages. NUnits own documentation is available on their [documentation page](https://docs.nunit.org/articles/nunit/intro.html).
+
 ### Coverage and purpose
 * What does the backend testing cover?
 * In short: What is our purpose of doing testing?
