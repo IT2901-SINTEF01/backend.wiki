@@ -1,12 +1,12 @@
 ## Example 1
-__Topic 1__
+Topic 1
 * Page 1
 * Page 2
 
-__Topic 2__
+Topic 2
 * Page 1
 
 ## Example 2
-__Topic 1__
+Topic 1
 * Page 1
     * Subpage 1
