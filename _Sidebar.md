@@ -1,5 +1,5 @@
 Continuous Integration
-* ![Documentation](https://github.com/IT2901-SINTEF01/backend/wiki/Document-CI)
+* [Documentation](https://github.com/IT2901-SINTEF01/backend/wiki/Document-CI)
 
 Topic 2
 * Page 1
