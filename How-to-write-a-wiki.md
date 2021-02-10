@@ -10,13 +10,13 @@ Regular text.
 \_ _Italic text for enunciation._ \_
 \__ __Bold text for enunciation.__ \__
 
-\#\# ## Another subtitle
+## \#\# Another subtitle
 More text to explain this section.
 !\[Title of photo\]\(Link to photo\)
 Some fact with link to source following. \[Name of source\]\(Link to source\)
 
-\`\`\`
-```
+
+``` \`\`\`
 Code examples if necessary.
-```
-\`\`\`
+\`\`\` ```
+
