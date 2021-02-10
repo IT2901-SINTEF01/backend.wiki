@@ -1,0 +1,1 @@
+SINTEF AS 2021
