@@ -1,12 +1,10 @@
 [__HOME__](https://github.com/IT2901-SINTEF01/backend/wiki)
 
-Continuous Integration
-* [Documentation](https://github.com/IT2901-SINTEF01/backend/wiki/Document-CI)
+Overview
+* [Backend architecture](https://github.com/IT2901-SINTEF01/backend/wiki/Document-architecture)
+* [Folder structure](https://github.com/IT2901-SINTEF01/backend/wiki/Folder-structure)
+* [Code style](https://github.com/IT2901-SINTEF01/backend/wiki/Code-style)
 
-Topic 2
-* Page 1
-
-## Example 2
-Topic 1
-* Page 1
-    * Subpage 1
+CI/CD
+* [Continuous Integration](https://github.com/IT2901-SINTEF01/backend/wiki/Document-CI)
+* [Testing](https://github.com/IT2901-SINTEF01/backend/wiki/Testing)
