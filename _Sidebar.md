@@ -8,3 +8,6 @@ Overview
 CI/CD
 * [Continuous Integration](https://github.com/IT2901-SINTEF01/backend/wiki/Document-CI)
 * [Testing](https://github.com/IT2901-SINTEF01/backend/wiki/Testing)
+
+
+[How to write a wiki](https://github.com/IT2901-SINTEF01/backend/wiki/How-to-write-a-wiki)
