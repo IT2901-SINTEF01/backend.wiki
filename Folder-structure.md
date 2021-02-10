@@ -7,6 +7,8 @@ As of now, the solution only contains two actual folders, namely for the API and
 * Controllers
 * Services
 * Models
+* Converters
+* Parsers
 * Middleware
 * Exceptions
 * Persistence
