@@ -12,11 +12,13 @@ Regular text.
 
 ## \#\# Another subtitle
 More text to explain this section.
-!\[Title of photo\]\(Link to photo\)
-Some fact with link to source following. \[Name of source\]\(Link to source\)
+
+If you're adding a photo: !\[Title of photo\]\(Link to photo\)
+
+If you're adding a link: \[Name of source\]\(Link to source\)
 
 
-``` \`\`\`
+``` ```
 Code examples if necessary.
-\`\`\` ```
+``` ```
 
