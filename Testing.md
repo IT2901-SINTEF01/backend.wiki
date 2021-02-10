@@ -19,4 +19,7 @@ This project uses [NUnit](https://nunit.org/), a unit-testing framework for all 
 
 ### Coverage and purpose
 * What does the backend testing cover?
+
 * In short: What is our purpose of doing testing?
+
+This projects sees to serve as a man-in-the middle between Open Data sources and end-users. It is therefore critical that data being processed and displayed are correct in value and type. Writing tests is on way of assuring that these properties are maintained at entry, during processing and at exit.
