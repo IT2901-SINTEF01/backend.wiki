@@ -5,12 +5,15 @@ _Start by writing a concise title._
 ### \#\#\# Title
 \_ _Short overview of the page_ \_
 
-\#\# ## Subtitle
+## \#\# Subtitle
 Regular text.
+
 \_ _Italic text for enunciation._ \_
+
 \__ __Bold text for enunciation.__ \__
 
 ## \#\# Another subtitle
+
 More text to explain this section.
 
 If you're adding a photo: !\[Title of photo\]\(Link to photo\)
@@ -18,7 +21,7 @@ If you're adding a photo: !\[Title of photo\]\(Link to photo\)
 If you're adding a link: \[Name of source\]\(Link to source\)
 
 
-``` ```
-Code examples if necessary.
-``` ```
+``` 
+\```Code examples if necessary.\```
+``` 
 
