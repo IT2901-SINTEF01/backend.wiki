@@ -2,17 +2,17 @@ The following can be copied when creating a new wiki page. Be sure to link this 
 
 _Start by writing a concise title._
 
-### \#\#\# Title
+## \#\# Title
 \_ _Short overview of the page_ \_
 
-## \#\# Subtitle
+### \#\#\# Subtitle
 Regular text.
 
 \_ _Italic text for enunciation._ \_
 
 \__ __Bold text for enunciation.__ \__
 
-## \#\# Another subtitle
+### \#\#\# Another subtitle
 
 More text to explain this section.
 
@@ -22,6 +22,6 @@ If you're adding a link: \[Name of source\]\(Link to source\)
 
 
 ``` 
- ```Code examples if necessary.```
+```Write code between these ticks if you're adding coding examples```
 ``` 
 
