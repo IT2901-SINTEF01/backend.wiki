@@ -12,3 +12,9 @@ dotnet test
 ### Where to find tests
 
 All tests are located in `/BackendTests/`.
+
+### Testing framework
+
+### Coverage and purpose
+* What does the backend testing cover?
+* In short: What is our purpose of doing testing?
