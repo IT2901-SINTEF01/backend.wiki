@@ -1,7 +1,7 @@
 [__HOME__](https://github.com/IT2901-SINTEF01/backend/wiki)
 
 Overview
-* [Backend architecture](https://github.com/IT2901-SINTEF01/backend/wiki/Document-architecture)
+* [Architecture](https://github.com/IT2901-SINTEF01/backend/wiki/Document-architecture)
 * [Folder structure](https://github.com/IT2901-SINTEF01/backend/wiki/Folder-structure)
 * [Code style](https://github.com/IT2901-SINTEF01/backend/wiki/Code-style)
 
