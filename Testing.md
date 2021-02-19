@@ -21,3 +21,12 @@ This project uses [NUnit](https://nunit.org/), a unit-testing framework for all 
 * In short: What is our purpose of doing testing?
 
 This projects sees to serve as a man-in-the middle between Open Data sources and end-users. It is therefore critical that data being processed and displayed are correct in value and type. Writing tests is on way of assuring that these properties are maintained at entry, during processing and at exit.
+
+### Mocking
+_When testing, we can either access the relevant API's with regular HTTP requests, or use fake data (mocking). We use a mocking tool called "Bogus" to create this fake data._
+
+The application decides whether or not to use real data during runtime, by checking a configuration variable called "MockRequests". This check can be found in the _Startup.cs_ file, and looks like this:
+```cs
+Configuration.GetValue<bool>("MockRequests")
+```
+The correct services are then applied to the application, and it runs with either real or mocked data.
