@@ -32,4 +32,4 @@ Configuration.GetValue<bool>("MockRequests")
 The correct services are then applied to the application, and it runs with either real or mocked data.
 
 #### Configuring a new mocking service
-To create a new mocking service, the easiest way is to copy the Met API example, located in the Mocks directory in the project root. You will need a POCO, and it's best if you know approximately what values to use. Start by looking at the existing example(s), or check (this)[https://github.com/bchavez/Bogus] out.
+To create a new mocking service, the easiest way is to look at the Met API example, located in the Mocks directory in the project root. You will need a POCO so you can configure the mock-object. It's naturally better if you know approximately what values to use (we want the mocking data to be as accurate as possible). Start by looking at the existing example(s), or check [this](https://github.com/bchavez/Bogus) out.
