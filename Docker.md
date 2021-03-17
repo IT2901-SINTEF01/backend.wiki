@@ -12,3 +12,5 @@ You can also select the build to run based on the tags [here](https://github.com
 ```bash
 docker run -p 5000:80 ghcr.io/it2901-sintef01/backend:latest
 ```
+
+You will also need to add `-e` with the applicable environment variables (specified in README).
