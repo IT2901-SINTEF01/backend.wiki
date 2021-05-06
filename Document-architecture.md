@@ -37,7 +37,7 @@ By taking advantage of this we can create field in the database that consists of
    },
    "name":"MetAPI Forecast",
    "description":"This service delivers a full weather forecast for one location, that is, a forecast with several parameters for a nine-day period.",
-   "datasource_id":"MET_API"
+   "datasource_id":"MET_API",
    "tags":[
       "meteorologisk institutt",
       "Met",
