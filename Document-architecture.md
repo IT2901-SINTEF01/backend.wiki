@@ -15,6 +15,7 @@ By taking advantage of this we can create field in the database that consists of
 {
    "_id":"ID of the document",
    "name":"Name of the document",
+   "datasource_id":"Custom made ID for each data source",
    "description":"Description of the document",
    "tags":[
       "An array of tags for this data source"
@@ -36,6 +37,7 @@ By taking advantage of this we can create field in the database that consists of
    },
    "name":"MetAPI Forecast",
    "description":"This service delivers a full weather forecast for one location, that is, a forecast with several parameters for a nine-day period.",
+   "datasource_id":"MET_API"
    "tags":[
       "meteorologisk institutt",
       "Met",
